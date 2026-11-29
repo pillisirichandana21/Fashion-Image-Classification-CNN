@@ -1,0 +1,72 @@
+# Fashion Image Classification using CNN 👗
+
+## Project Overview
+This project uses a Convolutional Neural Network (CNN) to classify fashion images into different clothing categories.
+
+Users can upload a clothing image through a Streamlit web application and get the predicted clothing category.
+
+## Technologies Used
+- Python
+- TensorFlow / Keras
+- CNN (Convolutional Neural Network)
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Streamlit
+
+## Dataset
+Fashion-MNIST Dataset
+
+The dataset contains 10 different fashion categories:
+1. T-shirt/Top
+2. Trouser
+3. Pullover
+4. Dress
+5. Coat
+6. Sandal
+7. Shirt
+8. Sneaker
+9. Bag
+10. Ankle Boot
+
+## Project Files
+- `Week2_Fashion_Image_Classification_CNN.ipynb` – Model training and evaluation.
+- `app.py` – Streamlit web application.
+- `fashion_cnn_model (2).keras` – Trained CNN model.
+- `requirements.txt` – Required Python libraries.
+
+## Model Evaluation
+The model is evaluated using:
+- Accuracy
+- Confusion Matrix
+- Classification Report
+
+## How to Run the Project
+
+1. Clone the repository:
+   `git clone https://github.com/pillisirichandana21/Fashion-Image-Classification-CNN.git`
+
+2. Open the project folder:
+   `cd Fashion-Image-Classification-CNN`
+
+3. Install dependencies:
+   `pip install -r requirements.txt`
+
+4. Run the Streamlit application:
+   `streamlit run app.py`
+
+## Application Features
+- Upload fashion images.
+- Predict clothing categories.
+- Display classification results through a simple interface.
+
+## Author
+P. Sirichandana
+
+CSE – 2nd Year
+
+CMR Institute of Technology
+
+## Project Type
+Week 2 – CNN Based Deep Learning Project
