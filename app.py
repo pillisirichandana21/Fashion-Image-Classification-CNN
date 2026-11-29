@@ -9,7 +9,7 @@ st.write("Upload a clothing image to predict its category.")
 
 @st.cache_resource
 def load_model():
-    return tf.keras.models.load_model("fashion_cnn_model.keras")
+    return tf.keras.models.load_model("fashion_cnn_model (2).keras")
 
 model = load_model()
 
